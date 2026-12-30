@@ -193,6 +193,14 @@
 						"table_name": {
 							"value": "@activity('Read tables details').output.firstRow.silver_table_name",
 							"type": "Expression"
+						},
+						"merge_keys": {
+							"value": "@activity('Read tables details').output.firstRow.merge_keys",
+							"type": "Expression"
+						},
+						"load_type": {
+							"value": "@activity('Read tables details').output.firstRow.load_type",
+							"type": "Expression"
 						}
 					}
 				},
