@@ -91,7 +91,7 @@
 							"type": "Expression"
 						},
 						"source_file_format": {
-							"value": "@coalesce(activity('Read tables details').output.firstRow.source_file_system,'')",
+							"value": "@coalesce(activity('Read tables details').output.firstRow.source_file_format,'')",
 							"type": "Expression"
 						}
 					}
