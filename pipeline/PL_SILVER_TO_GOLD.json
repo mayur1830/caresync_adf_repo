@@ -173,7 +173,7 @@
 									{
 										"type": "Query",
 										"text": {
-											"value": "update ctrl.audit_log\nset status='SUCCESS', end_time=SYSUTCDATETIME(),\nrecords_written=@{activity('SILVER TO GOLD').output.runOutput.record_count}\nWHERE adf_run_id='@{pipeline().parameters.adf_run_id}' and table_id=@{item().table_id}",
+											"value": "update ctrl.audit_log\nset status='SUCCESS', end_time=SYSUTCDATETIME(),\nrecords_written=@{activity('SILVER TO GOLD').output.runOutput}\nWHERE adf_run_id='@{pipeline().parameters.adf_run_id}' and table_id=@{item().table_id}",
 											"type": "Expression"
 										}
 									}
@@ -188,7 +188,7 @@
 		"parameters": {
 			"adf_run_id": {
 				"type": "string",
-				"defaultValue": "a9"
+				"defaultValue": "a78"
 			}
 		},
 		"variables": {
