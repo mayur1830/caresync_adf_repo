@@ -464,6 +464,23 @@
 						}
 					]
 				}
+			},
+			{
+				"name": "Update Pipeline as Failed",
+				"type": "Fail",
+				"dependsOn": [
+					{
+						"activity": "Bronze to Silver",
+						"dependencyConditions": [
+							"Failed"
+						]
+					}
+				],
+				"userProperties": [],
+				"typeProperties": {
+					"message": "Inner pipeline Failed",
+					"errorCode": "500"
+				}
 			}
 		],
 		"parameters": {
