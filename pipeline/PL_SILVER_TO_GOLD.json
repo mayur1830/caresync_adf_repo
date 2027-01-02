@@ -180,6 +180,23 @@
 								],
 								"scriptBlockExecutionTimeout": "02:00:00"
 							}
+						},
+						{
+							"name": "Update Pipeline as Failed",
+							"type": "Fail",
+							"dependsOn": [
+								{
+									"activity": "SILVER TO GOLD",
+									"dependencyConditions": [
+										"Failed"
+									]
+								}
+							],
+							"userProperties": [],
+							"typeProperties": {
+								"message": "Inner pipeline Failed",
+								"errorCode": "500"
+							}
 						}
 					]
 				}
